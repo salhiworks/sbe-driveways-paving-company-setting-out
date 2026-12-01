@@ -1,0 +1,450 @@
+{
+  "about": "Provenance of every bundled photograph of driveways-paving-company-setting-out: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/driveways-paving-company-setting-out/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-29",
+  "originals": [
+    {
+      "master": "pexels-17366748.jpg",
+      "source": "pexels",
+      "pexelsId": 17366748,
+      "page": "https://www.pexels.com/photo/pavers-on-pavement-17366748/",
+      "photographer": "TXTR",
+      "photographerProfile": "https://www.pexels.com/@txtr-1200295/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/17366748/pexels-photo-17366748.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 2414,
+      "height": 3579,
+      "sha256": "95de604600aa31ef5917ea14aaec41fe8835961ff725aae43214c849f03ad149",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero",
+          "crop": {
+            "left": 0,
+            "top": 560,
+            "width": 2414,
+            "height": 2400
+          },
+          "retouch": [],
+          "alt": "Buff clay pavers laid in a herringbone pattern, seen from directly above."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16239802.jpg",
+      "source": "pexels",
+      "pexelsId": 16239802,
+      "page": "https://www.pexels.com/photo/close-up-of-worker-holding-pavers-in-rain-16239802/",
+      "photographer": "Marianna Zuzanna",
+      "photographerProfile": "https://www.pexels.com/@marianna-zuzanna-498248397/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16239802/pexels-photo-16239802.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5760,
+      "height": 3840,
+      "sha256": "417339e862ba48df458e39d380b9a8660b5da256ffd8c5f605a4c48c2f4f6004",
+      "generated": false,
+      "uses": [
+        {
+          "id": "block",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 3780,
+              "top": 820,
+              "width": 250,
+              "height": 310,
+              "blur": 16,
+              "why": "a maker’s label on the waterproof trousers"
+            }
+          ],
+          "alt": "A gloved hand sets a stack of grey concrete blocks onto new block paving in the rain, beside a lawn."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16239801.jpg",
+      "source": "pexels",
+      "pexelsId": 16239801,
+      "page": "https://www.pexels.com/photo/worker-working-with-pavement-pavers-16239801/",
+      "photographer": "Marianna Zuzanna",
+      "photographerProfile": "https://www.pexels.com/@marianna-zuzanna-498248397/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16239801/pexels-photo-16239801.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3691,
+      "height": 5536,
+      "sha256": "0bf2605f184c7c344fe88bf8ac3ffde1651218f02773d703c693f44a7ee0cbc8",
+      "generated": false,
+      "uses": [
+        {
+          "id": "planning",
+          "crop": {
+            "left": 0,
+            "top": 1500,
+            "width": 3691,
+            "height": 2770
+          },
+          "retouch": [],
+          "alt": "A paver in green rain gear sets grey blocks onto a sand bed, along a yellow string line stretched between steel pins."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4509089.jpg",
+      "source": "pexels",
+      "pexelsId": 4509089,
+      "page": "https://www.pexels.com/photo/crop-faceless-man-laying-bricks-on-ground-4509089/",
+      "photographer": "Littlehampton Bricks",
+      "photographerProfile": "https://www.pexels.com/@littlehampton-bricks-2717960/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4509089/pexels-photo-4509089.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "950995faead75969279bb465bd7950364ef4ac565d512e9e5cff9cdc5bc63584",
+      "generated": false,
+      "uses": [
+        {
+          "id": "clay",
+          "crop": null,
+          "retouch": [],
+          "alt": "A hand lays a red clay paver onto a smooth bed of sand, next to the pavers already laid."
+        }
+      ]
+    },
+    {
+      "master": "pexels-17366739.jpg",
+      "source": "pexels",
+      "pexelsId": 17366739,
+      "page": "https://www.pexels.com/photo/top-view-of-pavement-17366739/",
+      "photographer": "TXTR",
+      "photographerProfile": "https://www.pexels.com/@txtr-1200295/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/17366739/pexels-photo-17366739.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 2845,
+      "height": 3638,
+      "sha256": "1daba36a2c3bb7ea9e7d1c70fbcdaa0cdacea9d0845df09732b4744caf5774aa",
+      "generated": false,
+      "uses": [
+        {
+          "id": "herringbone",
+          "crop": {
+            "left": 0,
+            "top": 400,
+            "width": 2845,
+            "height": 2845
+          },
+          "retouch": [],
+          "alt": "Weathered red clay pavers in a herringbone pattern at forty-five degrees, seen from above."
+        }
+      ]
+    },
+    {
+      "master": "pexels-30290374.jpg",
+      "source": "pexels",
+      "pexelsId": 30290374,
+      "page": "https://www.pexels.com/photo/snow-dusted-stone-patio-with-intricate-design-30290374/",
+      "photographer": "Kata Tsumuri",
+      "photographerProfile": "https://www.pexels.com/@kata-tsumuri-395883531/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/30290374/pexels-photo-30290374.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "882c6e3bd4d61fa70852aea105f8deefaf52f8c3b048ca1dbaa18f9aa111e923",
+      "generated": false,
+      "uses": [
+        {
+          "id": "resin",
+          "crop": {
+            "left": 0,
+            "top": 1800,
+            "width": 3200,
+            "height": 2200
+          },
+          "retouch": [],
+          "alt": "A fine, pale stone-aggregate surface beside a curving row of dark setts and stone flags, lightly dusted with snow."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6018652.jpg",
+      "source": "pexels",
+      "pexelsId": 6018652,
+      "page": "https://www.pexels.com/photo/workers-putting-concrete-on-the-road-6018652/",
+      "photographer": "Nicolette Villavicencio",
+      "photographerProfile": "https://www.pexels.com/@nicolette-villavicencio-1114434/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6018652/pexels-photo-6018652.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4299,
+      "height": 3456,
+      "sha256": "9a2153c21a444e6a42bc9147b4472fa87bdeb346995f31f721f71d8e1e180c9b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "tarmac",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 2395,
+              "top": 1455,
+              "width": 150,
+              "height": 85,
+              "blur": 10,
+              "why": "a printed label on the broom head"
+            }
+          ],
+          "alt": "A broom brushes the edge of a strip of fresh black asphalt, laid against older, paler asphalt."
+        }
+      ]
+    },
+    {
+      "master": "pexels-237950.jpg",
+      "source": "pexels",
+      "pexelsId": 237950,
+      "page": "https://www.pexels.com/photo/focus-photo-of-gray-stones-237950/",
+      "photographer": "Johnny Mckane",
+      "photographerProfile": "https://www.pexels.com/@johnnymckane/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/237950/pexels-photo-237950.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4592,
+      "height": 3056,
+      "sha256": "173d266d2da5191fd3cbadf868762f8404f514a0b96f5042e95164130c066e61",
+      "generated": false,
+      "uses": [
+        {
+          "id": "gravel",
+          "crop": null,
+          "retouch": [],
+          "alt": "Angular blue-grey stone chippings, close up, with the background out of focus."
+        }
+      ]
+    },
+    {
+      "master": "pexels-12715967.jpg",
+      "source": "pexels",
+      "pexelsId": 12715967,
+      "page": "https://www.pexels.com/photo/gray-cobblestone-pavement-12715967/",
+      "photographer": "Magda Ehlers",
+      "photographerProfile": "https://www.pexels.com/@magda-ehlers-pexels/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/12715967/pexels-photo-12715967.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "a67c5a379d90521eb307b7bdfe78262c2209893d5303c8cf35f7c20f34f3fb7d",
+      "generated": false,
+      "uses": [
+        {
+          "id": "setts-fan",
+          "crop": null,
+          "retouch": [],
+          "alt": "Dark grey stone setts laid in sweeping fan-shaped arcs, seen from above."
+        }
+      ]
+    },
+    {
+      "master": "pexels-13778557.jpg",
+      "source": "pexels",
+      "pexelsId": 13778557,
+      "page": "https://www.pexels.com/photo/street-texture-stone-paving-stones-13778557/",
+      "photographer": "Alfredo Marco Pradil",
+      "photographerProfile": "https://www.pexels.com/@marcologous/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/13778557/pexels-photo-13778557.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 8256,
+      "height": 6192,
+      "sha256": "e40904aa600525fc04be6701599466a030520d157ea23f0590b0eb0d82d16507",
+      "generated": false,
+      "uses": [
+        {
+          "id": "setts-rows",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 8256,
+            "height": 5504
+          },
+          "retouch": [],
+          "alt": "Grey stone setts laid in straight rows with pale mortar joints."
+        }
+      ]
+    },
+    {
+      "master": "pexels-36866669.jpg",
+      "source": "pexels",
+      "pexelsId": 36866669,
+      "page": "https://www.pexels.com/photo/backyard-stone-path-with-wooden-fence-36866669/",
+      "photographer": "Daniel Agundiz",
+      "photographerProfile": "https://www.pexels.com/@daniel-agundiz-2159069831/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/36866669/pexels-photo-36866669.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 2400,
+      "height": 3600,
+      "sha256": "0e38b366fd8ee28bd4bc9564a30ea7cd033cc03044972f56ce4e886f9c251062",
+      "generated": false,
+      "uses": [
+        {
+          "id": "side-path",
+          "crop": null,
+          "retouch": [],
+          "alt": "A path of buff stone slabs runs along a timber fence to a gate, with a strip of pebbles at the fence and a hedge on the other side."
+        }
+      ]
+    },
+    {
+      "master": "pexels-38548344.jpg",
+      "source": "pexels",
+      "pexelsId": 38548344,
+      "page": "https://www.pexels.com/photo/charming-garden-pathway-in-summer-coesfeld-38548344/",
+      "photographer": "Sergej *****",
+      "photographerProfile": "https://www.pexels.com/@strannik-sk/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/38548344/pexels-photo-38548344.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "e2d428591cde2c60855a9502891b442a22c5c5690db9801a1568d73b5edde468",
+      "generated": false,
+      "uses": [
+        {
+          "id": "palisade",
+          "crop": null,
+          "retouch": [],
+          "alt": "A grey block path curves between planted borders, beside a raised bed held by a row of round concrete posts."
+        }
+      ]
+    },
+    {
+      "master": "pexels-38188638.jpg",
+      "source": "pexels",
+      "pexelsId": 38188638,
+      "page": "https://www.pexels.com/photo/modern-paved-pathway-with-greenery-in-coesfeld-38188638/",
+      "photographer": "Sergej *****",
+      "photographerProfile": "https://www.pexels.com/@strannik-sk/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/38188638/pexels-photo-38188638.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3888,
+      "height": 5184,
+      "sha256": "841d6b3a239e365728e8c0b4501b1c81416bbe7b06dc68b7eb5178af9bb4be75",
+      "generated": false,
+      "uses": [
+        {
+          "id": "buff-path",
+          "crop": null,
+          "retouch": [],
+          "alt": "A wide path of long buff blocks meets a band of grey blocks, beside a concrete planter wall with tall grasses."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6240578.jpg",
+      "source": "pexels",
+      "pexelsId": 6240578,
+      "page": "https://www.pexels.com/photo/metal-drainages-on-the-wet-asphalt-road-6240578/",
+      "photographer": "Brixiv",
+      "photographerProfile": "https://www.pexels.com/@brixiv/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6240578/pexels-photo-6240578.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 6192,
+      "height": 4128,
+      "sha256": "35c9fede1d3f4899c0fd22f894ddadc3c8a51711f4a5647b8e21ad49ceb2cc3e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "drain",
+          "crop": null,
+          "retouch": [],
+          "alt": "Two metal drain grates in wet paving at night, the surface shining in warm street light."
+        }
+      ]
+    },
+    {
+      "master": "pexels-36315333.jpg",
+      "source": "pexels",
+      "pexelsId": 36315333,
+      "page": "https://www.pexels.com/photo/geometric-cobblestone-path-with-moss-36315333/",
+      "photographer": "Büşranur DIŞBUDAK",
+      "photographerProfile": "https://www.pexels.com/@herhangibili/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/36315333/pexels-photo-36315333.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 3024,
+      "height": 4032,
+      "sha256": "f24a9dc8dbe6291ce6fa7c55bcf1a19631c82b2cb0cf18506976a0172331fc0f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "moss",
+          "crop": null,
+          "retouch": [],
+          "alt": "Grey square paving blocks with small pale squares between them, and moss growing in the joints."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4599912.jpg",
+      "source": "pexels",
+      "pexelsId": 4599912,
+      "page": "https://www.pexels.com/photo/macro-photography-of-gravel-4599912/",
+      "photographer": "kaboompics",
+      "photographerProfile": "https://www.pexels.com/@karola-g/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4599912/pexels-photo-4599912.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 4480,
+      "height": 6720,
+      "sha256": "46803a1c36a7e11f22d42470adf06cbc8b61286a4a1a72bc31396c41e6097a1d",
+      "generated": false,
+      "uses": [
+        {
+          "id": "subbase",
+          "crop": {
+            "left": 0,
+            "top": 1120,
+            "width": 4480,
+            "height": 4480
+          },
+          "retouch": [],
+          "alt": "Large pieces of crushed grey stone, close up."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8171766.jpg",
+      "source": "pexels",
+      "pexelsId": 8171766,
+      "page": "https://www.pexels.com/photo/a-scenic-view-of-a-city-8171766/",
+      "photographer": "Eriks Abzinovs",
+      "photographerProfile": "https://www.pexels.com/@pixworthmedia/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8171766/pexels-photo-8171766.jpeg",
+      "downloadedAt": "2026-11-29",
+      "width": 5304,
+      "height": 6630,
+      "sha256": "0f7e55dcf3f1ebd0afb0b57799c5c48a6291b9acb09c12afce70e5741e627424",
+      "generated": false,
+      "uses": [
+        {
+          "id": "cheltenham",
+          "crop": {
+            "left": 0,
+            "top": 1800,
+            "width": 5304,
+            "height": 3600
+          },
+          "retouch": [],
+          "alt": "Cheltenham from the hills at dusk: the town’s lights spread across the plain under a purple sky."
+        }
+      ]
+    }
+  ]
+}
