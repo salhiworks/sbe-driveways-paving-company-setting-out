@@ -38,15 +38,16 @@ An AI coding agent (or you, in a terminal) can do everything except what needs
 | Verify your sending domain in Resend (DNS records at your domain host) and create two sending-only keys | 6 |
 | Create a Supabase access token; type it and the two keys into `.sbe/setup.env` yourself — never into a chat — and revoke the token afterwards | 7 |
 | Your photographs and words; the owner password (from the emailed link); a test email; switching on online requests | 8, 10 |
-| Upload `dist/` to your host (or connect your host to the agent); decide when the site goes public | 10 |
+| Upload the website to your host (or connect your host to the agent); decide when the site goes public | 10 |
 
 Everything else — installing, checking, `setup`, `doctor`, building, the
 search-engine pages, the photo sizes — is the agent's (AGENTS.md).
 
 ## Ten steps from download to a live website
 
-**1. Get the files.** Copy this folder (or create a repository from the
-template). You need Node.js 22.12 or newer (the engine's setup command needs it).
+**1. Get the files.** On GitHub, press **Code → Download ZIP** and extract it.
+No GitHub account is needed (with one, you can create a repository from the
+template instead). You need Node.js 22.12 or newer (the engine's setup command needs it).
 
 **2. Install.**
 
@@ -121,16 +122,22 @@ npm run serve        # check it locally the way a host serves it (real 404s)
 The build reads the business's **published** data only and stops — with the
 reason — if it cannot.
 
-**10. Publish.** Recommended: put this folder in its own (private) GitHub
-repository and import it in Hostinger as a **Node.js Web App** (Websites → Add
-website → Node.js Web App → Import Git repository): framework Vite, Node.js 22,
-build command `npm run build`, output directory `dist`, no entry file, and the
-environment variables `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` and
-`SITE_URL` (plus `VITE_TURNSTILE_SITE_KEY` with Turnstile, and
-`SITE_INDEXING=off` — exactly `off` — only for a staging site). Every push to
-`main` rebuilds the site; no Node.js server runs. Without GitHub: upload the
-**contents** of `dist/` — including the hidden
-`.htaccess` — to the website's folder (Hostinger: File Manager → `public_html`).
+**10. Publish.** In Hostinger, make a **Node.js Web App**: Websites → Add
+website → Web app. Choose **Upload your files** and select a ZIP of this
+folder: `package.json` at the top, without `node_modules/`, `dist/`, `.git/`,
+`.env` and `.sbe/` (which can hold secrets). Or keep the folder in its own
+private GitHub repository and choose **Import your Git repository**. Framework
+Vite, Node.js 22, build command `npm run build`, output directory `dist`, no
+entry file, and the environment variables `VITE_SUPABASE_URL`,
+`VITE_SUPABASE_PUBLISHABLE_KEY` and `SITE_URL` (plus `VITE_TURNSTILE_SITE_KEY`
+with Turnstile, and `SITE_INDEXING=off` — exactly `off` — only for a staging
+site). They are read at build time: after changing one, build again. No
+Node.js server runs. To update the website later, press **Redeploy** and
+upload a new ZIP, or push to `main`. If its address changes, run setup (step
+7) again with the new `SITE_URL`, so the password-reset email returns to
+`/admin/`. A host that only serves files works too: upload the **contents** of
+`dist/` — including the hidden `.htaccess` — to the website's folder
+(Hostinger: File Manager → `public_html`).
 Open `https://<your site>/admin/` → **Forgot your password?** to set the
 owner's password, and sign in. Then, in the dashboard:
 

@@ -3774,3 +3774,39 @@ textarea.input {
     scroll-behavior: auto !important;
   }
 }
+
+/* A long business name wraps between its words on phones, and the buttons keep their place. A name that fits on one line looks the same as before. */
+@media (max-width: 64em) {
+  .masthead .brand {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .masthead .wordmark,
+  .masthead .wordmark-name {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .masthead .nav-narrow {
+    flex: none;
+  }
+}
+
+@media (max-width: 40em) {
+  .masthead .wordmark-name.is-long {
+    font-size: 0.86rem;
+    font-stretch: 125%;
+    letter-spacing: 0.06em;
+    line-height: 1.1;
+  }
+}
+
+/* One very long word: a little smaller, so it stays in one piece. */
+@media (max-width: 22.4em) {
+  .masthead .wordmark-name.long-word {
+    font-size: 3.4vw;
+    letter-spacing: 0.03em;
+  }
+}
